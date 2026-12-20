@@ -2,9 +2,9 @@
 
 **Muneeb Rashid**, **Muhammad Ishtiaq** · Department of Computer Science, FAST National University of Computer and Emerging Sciences (FAST-NUCES), Islamabad, Pakistan
 
-**Status:** Manuscript (December 2026). Not yet peer reviewed. It builds on the first author's MS thesis, *Deepfake Video Detection Using Neural Network* (FAST-NUCES, 2023), supervised by the second author. The audit, experiments and analysis were carried out in 2026; no thesis text, figure or result is reused.
+**Status:** Manuscript, not yet peer reviewed. It builds on the first author's MS thesis, *Deepfake Video Detection Using Neural Network* (FAST-NUCES, 2023), supervised by the second author.
 
-📄 **[Read the paper (PDF)](Rashid_Ishtiaq_2026_Deepfake_CNN_LSTM_Evaluation.pdf)**
+📄 **[Read the paper (PDF)](Rashid_Ishtiaq_Deepfake_CNN_LSTM_Evaluation.pdf)**
 
 ## Abstract
 
@@ -14,4 +14,4 @@ Detectors that combine a convolutional neural network (CNN) with a long short-te
 
 ## Citation
 
-Rashid, M., & Ishtiaq, M. (2026). *Deepfake Video Detection Using CNN–LSTM: An Empirical Evaluation.* Manuscript.
+Rashid, M., & Ishtiaq, M. *Deepfake Video Detection Using CNN–LSTM: An Empirical Evaluation.* Manuscript.
